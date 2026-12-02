@@ -1,0 +1,30 @@
+[
+  {
+    "nombre": "Lucía Fernández",
+    "email": "lucia@raizvivero.com",
+    "puesto": "CEO",
+    "foto": "/img/equipo/avatar1.svg",
+    "orden": 1
+  },
+  {
+    "nombre": "Martín Gómez",
+    "email": "martin@raizvivero.com",
+    "puesto": "Desarrollador frontend",
+    "foto": "/img/equipo/avatar2.svg",
+    "orden": 2
+  },
+  {
+    "nombre": "Sofía Ramírez",
+    "email": "sofia@raizvivero.com",
+    "puesto": "Diseñadora UX/UI",
+    "foto": "/img/equipo/avatar3.svg",
+    "orden": 3
+  },
+  {
+    "nombre": "Tomás Acosta",
+    "email": "tomas@raizvivero.com",
+    "puesto": "Encargado del vivero",
+    "foto": "/img/equipo/avatar4.svg",
+    "orden": 4
+  }
+]

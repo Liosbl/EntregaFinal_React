@@ -1,0 +1,129 @@
+:root {
+  --color-bosque: #1F3D2B;
+  --color-musgo-oscuro: #3E5F2F;
+  --color-musgo: #5E7F45;
+  --color-salvia: #DDE6CF;
+  --color-fondo: #EEF2E6;
+  --color-papel: #FAFCF6;
+  --color-girasol: #E8B931;
+  --color-tinta: #1A2419;
+  --color-borde: #CCD8BC;
+  --color-error: #A3312A;
+
+  --fuente-titulos: 'Bricolage Grotesque', 'Trebuchet MS', sans-serif;
+  --fuente-texto: 'Figtree', 'Segoe UI', Arial, sans-serif;
+
+  --bs-body-bg: var(--color-fondo);
+  --bs-body-color: var(--color-tinta);
+  --bs-body-font-family: var(--fuente-texto);
+  --bs-link-color: var(--color-musgo-oscuro);
+  --bs-link-color-rgb: 62, 95, 47;
+  --bs-link-hover-color-rgb: 31, 61, 43;
+  --bs-border-color: var(--color-borde);
+  --bs-danger: var(--color-error);
+  --bs-danger-rgb: 163, 49, 42;
+  --bs-primary-rgb: 31, 61, 43;
+}
+
+body {
+  background: var(--color-fondo);
+  line-height: 1.55;
+}
+
+h1, h2, h3, h4, .fs-4 {
+  font-family: var(--fuente-titulos);
+  line-height: 1.15;
+}
+
+img {
+  max-width: 100%;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-girasol);
+  outline-offset: 2px;
+}
+
+svg {
+  vertical-align: -0.125em;
+}
+
+.btn-primary {
+  --bs-btn-bg: var(--color-bosque);
+  --bs-btn-border-color: var(--color-bosque);
+  --bs-btn-hover-bg: var(--color-musgo-oscuro);
+  --bs-btn-hover-border-color: var(--color-musgo-oscuro);
+  --bs-btn-active-bg: var(--color-musgo-oscuro);
+  --bs-btn-disabled-bg: var(--color-musgo);
+  --bs-btn-disabled-border-color: var(--color-musgo);
+}
+
+.btn-outline-primary {
+  --bs-btn-color: var(--color-bosque);
+  --bs-btn-border-color: var(--color-bosque);
+  --bs-btn-hover-bg: var(--color-bosque);
+  --bs-btn-hover-border-color: var(--color-bosque);
+  --bs-btn-active-bg: var(--color-bosque);
+}
+
+.btn-warning {
+  --bs-btn-bg: var(--color-girasol);
+  --bs-btn-border-color: var(--color-girasol);
+  --bs-btn-color: var(--color-tinta);
+  --bs-btn-hover-bg: #d9aa25;
+  --bs-btn-hover-border-color: #d9aa25;
+  font-weight: 600;
+}
+
+.btn-outline-danger {
+  --bs-btn-color: var(--color-error);
+  --bs-btn-border-color: var(--color-error);
+  --bs-btn-hover-bg: var(--color-error);
+  --bs-btn-hover-border-color: var(--color-error);
+}
+
+.btn-danger {
+  --bs-btn-bg: var(--color-error);
+  --bs-btn-border-color: var(--color-error);
+}
+
+.form-control,
+.form-select,
+.input-group-text {
+  background-color: #fff;
+}
+
+.modal-content {
+  background: var(--color-papel);
+  border-radius: 18px;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--color-musgo);
+  box-shadow: 0 0 0 0.2rem rgba(94, 127, 69, 0.25);
+}
+
+.form-check-input:checked {
+  background-color: var(--color-musgo-oscuro);
+  border-color: var(--color-musgo-oscuro);
+}
+
+.alert-light {
+  background: var(--color-papel);
+  border-color: var(--color-borde);
+}
+
+:root {
+  --toastify-color-success: var(--color-musgo-oscuro);
+  --toastify-color-error: var(--color-error);
+  --toastify-color-info: var(--color-bosque);
+  --toastify-color-warning: var(--color-girasol);
+  --toastify-font-family: var(--fuente-texto);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "nombre": "Monstera deliciosa",
+    "precio": 18500,
+    "imagen": "https://i.ibb.co/s9qML5HV/monstera.png",
+    "categoria": "Interior",
+    "descripcion": "La famosa costilla de Adán. Sus hojas grandes se abren con cortes a medida que crece.",
+    "luz": "Luz indirecta abundante",
+    "riego": "Cada 7 a 10 días",
+    "stock": 6,
+    "oferta": true
+  },
+  {
+    "nombre": "Potus dorado",
+    "precio": 7200,
+    "imagen": "https://i.ibb.co/0p7tDvXs/potus.png",
+    "categoria": "Interior",
+    "descripcion": "Planta colgante muy resistente, ideal para quienes recién empiezan.",
+    "luz": "Media sombra",
+    "riego": "Cuando la tierra esté seca",
+    "stock": 15,
+    "oferta": true
+  },
+  {
+    "nombre": "Cactus San Pedro",
+    "precio": 5400,
+    "imagen": "https://i.ibb.co/CpzCS134/cactus.png",
+    "categoria": "Suculentas",
+    "descripcion": "Columnar y de crecimiento lento. Casi no necesita cuidados.",
+    "luz": "Sol directo",
+    "riego": "Cada 15 a 20 días",
+    "stock": 10,
+    "oferta": true
+  },
+  {
+    "nombre": "Ficus lyrata",
+    "precio": 24900,
+    "imagen": "https://i.ibb.co/fzRWYwQ7/ficus.png",
+    "categoria": "Interior",
+    "descripcion": "Hojas con forma de violín que le dan presencia a cualquier living.",
+    "luz": "Luz indirecta abundante",
+    "riego": "Cada 7 días",
+    "stock": 3,
+    "oferta": true
+  },
+  {
+    "nombre": "Helecho Boston",
+    "precio": 8900,
+    "imagen": "https://i.ibb.co/MyZKvJPL/helecho.png",
+    "categoria": "Interior",
+    "descripcion": "Frondoso y de un verde intenso. Le encanta la humedad del baño.",
+    "luz": "Media sombra",
+    "riego": "Cada 3 a 4 días",
+    "stock": 8,
+    "oferta": false
+  },
+  {
+    "nombre": "Lavanda",
+    "precio": 6300,
+    "imagen": "https://i.ibb.co/v4BFvCY0/lavanda.png",
+    "categoria": "Exterior",
+    "descripcion": "Aromática, atrae abejas y florece en primavera y verano.",
+    "luz": "Sol directo",
+    "riego": "Cada 5 días",
+    "stock": 12,
+    "oferta": false
+  },
+  {
+    "nombre": "Echeveria",
+    "precio": 3800,
+    "imagen": "https://i.ibb.co/tP1PYMqq/echeveria.png",
+    "categoria": "Suculentas",
+    "descripcion": "Roseta compacta de tonos celestes. Queda linda en macetas chicas.",
+    "luz": "Sol directo o luz muy intensa",
+    "riego": "Cada 10 a 15 días",
+    "stock": 20,
+    "oferta": false
+  },
+  {
+    "nombre": "Sansevieria",
+    "precio": 9600,
+    "imagen": "https://i.ibb.co/xKSZBT9J/sansevieria.png",
+    "categoria": "Interior",
+    "descripcion": "Lengua de suegra. Aguanta poca luz y olvidos de riego.",
+    "luz": "Poca luz a luz indirecta",
+    "riego": "Cada 15 días",
+    "stock": 9,
+    "oferta": false
+  }
+]
